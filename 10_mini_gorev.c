@@ -1,9 +1,3 @@
-/* 10_mini_gorev.c — Deney mini görevi: ortalama ve en büyük değer
- * Aşağıdaki seri döngüyü OpenMP ile paralelleştirin. Sonucun doğru kalması
- * için hangi değişkenlere hangi reduction işlemi gerektiğini siz belirleyin.
- * Derleme : gcc -O2 -fopenmp 10_mini_gorev.c -o mini_gorev
- * Çalıştır: OMP_NUM_THREADS=1 ./mini_gorev  ve  OMP_NUM_THREADS=8 ./mini_gorev
- */
 #include <stdio.h>
 #include <stdlib.h>
 #include <omp.h>
